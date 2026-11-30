@@ -547,6 +547,103 @@ small {
     margin: 25px 0 30px 45px;
     font-size: 13px;
 }
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 8px 20px;
+}
+
+.banner {
+  background: #e9f2f5;
+  border-radius: 30px;
+  padding: 40px;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.banner img {
+  width: 100px;
+}
+
+.banner p {
+  font-size: 12px;
+  line-height: 1.5;
+  flex: 1;
+}
+
+.start {
+  background: #f45120;
+  color: white;
+  border-radius: 40px;
+  padding: 18px 45px;
+  font-size: 14px;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 45px 0 35px;
+}
+
+.logo {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.logo h2 {
+  font-size: 32px;
+  font-weight: 400;
+}
+
+.logo h2 span {
+  color: #35bce8;
+}
+
+.logo p {
+  font-size: 11px;
+  color: #999;
+}
+
+.social {
+  display: flex;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.social img {
+  width: 27px;
+  height: 27px;
+}
+
+.links p {
+  font-size: 11px;
+  margin-bottom: 20px;
+}
+
+.contact p {
+  font-size: 11px;
+  margin-bottom: 8px;
+}
+
+.blue {
+  color: #35bce8;
+}
+
+.gray {
+  color: #999;
+}
+
+.bottom {
+  border-top: 1px solid #ddd;
+  display: flex;
+  justify-content: space-between;
+  padding-top: 22px;
+  color: #999;
+  font-size: 12px;
+}
+
 
 
 @media (max-width: 500px) {
@@ -749,6 +846,41 @@ small {
     small {
         margin-left: 10px;
     }
+    .banner p br {
+    display: none;
+  }
+
+  .logo h2 {
+    font-size: 26px;
+  }
+
+  .container {
+    padding: 15px;
+  }
+ .banner, .footer, .bottom {
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .banner {
+    padding: 25px;
+  }
+
+  .banner img {
+    margin: auto;
+  }
+
+  .start {
+    text-align: center;
+  }
+
+  .footer {
+    flex-wrap: wrap;
+  }
+
+  .bottom {
+    align-items: flex-start;
+  }
 }
 
 
