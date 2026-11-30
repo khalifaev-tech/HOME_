@@ -176,6 +176,102 @@ body {
   margin: -14px auto 0;
   color: #292d43;
 }
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #24283e;
+}
+
+h1 {
+    text-align: center;
+    font-size: 32px;
+    font-weight: 600;
+    margin: 10px 0 23px;
+}
+
+.container {
+    max-width: 1200px;
+    width: 90%;
+    margin: auto;
+}
+
+.box {
+    height: 286px;
+    background: #eaf3f6;
+    border-radius: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 20px 45px;
+    gap: 25px;
+}
+
+.box img {
+    width: 305px;
+    height: 262px;
+    object-fit: contain;
+}
+
+.info {
+    width: 420px;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.tags span {
+    color: white;
+    font-size: 12px;
+    padding: 9px 18px;
+    border-radius: 25px;
+    white-space: nowrap;
+}
+
+.blue {
+    background: #508df5;
+}
+
+.orange {
+    background: #ffae50;
+}
+
+.red {
+    background: #ff6752;
+}
+
+.green {
+    background: #43ca76;
+}
+
+.sky {
+    background: #48b9ed;
+}
+
+.dark {
+    background: #4e7ebd;
+}
+
+.purple {
+    background: #a889fa;
+}
+
+.info p {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 19px;
+    margin-top: 18px;
+}
+
+   
+
 
 @media (max-width: 600px) {
   .container {
@@ -260,4 +356,36 @@ body {
     height: 45px;
     border-radius: 0 0 60px 60px;
   }
+  
 }
+ h1 {
+        font-size: 23px;
+        margin: 20px 10px;
+    }
+
+    .box {
+        height: auto;
+        flex-direction: column;
+        padding: 15px;
+        gap: 10px;
+    }
+
+    .box img {
+        width: 100%;
+        height: auto;
+        max-width: 305px;
+    }
+
+    .info {
+        width: 100%;
+    }
+
+    .tags {
+        justify-content: center;
+    }
+
+    .info p {
+        text-align: center;
+        margin-bottom: 15px;
+    }
+  }
